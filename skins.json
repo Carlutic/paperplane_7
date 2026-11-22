@@ -1,0 +1,32 @@
+[
+ {
+  "id": 191024,
+  "name": "Odette",
+  "displayName": "Genshin Odette-Whisper of Sacred Wings - Odette Whisper of Sacred Wings",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/Odette",
+  "image": "Covers/Odette.png",
+  "pmx": "Odette Whisper of Sacred Wings.pmx",
+  "base": "https://carlutic.github.io/paperplane_7/",
+  "noPhysics": true
+ },
+ {
+  "id": 191025,
+  "name": "Columbina",
+  "displayName": "GenshinColumbina R18 Ver1.0 By Feal - 哥伦比娅(Columbina) [Eye OFF] R18 ver1.0",
+  "weaponType": "",
+  "element": "Paperplane",
+  "gender": "Female",
+  "region": "",
+  "rarity": 5,
+  "directory": "chars/Columbina",
+  "image": "Covers/Columbina.png",
+  "pmx": "哥伦比娅(Columbina) [Eye OFF] R18 ver1.0.pmx",
+  "base": "https://carlutic.github.io/paperplane_7/",
+  "noPhysics": true
+ }
+]
