@@ -11,8 +11,7 @@
   "directory": "chars/Lorelei",
   "image": "Covers/Lorelei.png",
   "pmx": "Lorelei pajamas-R18v1.01.pmx",
-  "base": "https://carlutic.github.io/paperplane_7/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_7/"
  },
  {
   "id": 190035,
@@ -26,8 +25,7 @@
   "directory": "chars/Sharkry",
   "image": "Covers/Sharkry.png",
   "pmx": "夏克里-泳坛巨星R18V1.02.pmx",
-  "base": "https://carlutic.github.io/paperplane_7/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_7/"
  },
  {
   "id": 190036,
@@ -41,8 +39,7 @@
   "directory": "chars/Gen",
   "image": "Covers/Gen.png",
   "pmx": "夜兰 R18 V1.pmx",
-  "base": "https://carlutic.github.io/paperplane_7/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_7/"
  },
  {
   "id": 190037,
@@ -56,8 +53,7 @@
   "directory": "chars/char3",
   "image": "Covers/char3.png",
   "pmx": "火神 玛薇卡.pmx",
-  "base": "https://carlutic.github.io/paperplane_7/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_7/"
  },
  {
   "id": 190038,
@@ -71,8 +67,7 @@
   "directory": "chars/Odette",
   "image": "Covers/Odette.png",
   "pmx": "Odette Whisper of Sacred Wings EN.pmx",
-  "base": "https://carlutic.github.io/paperplane_7/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_7/"
  },
  {
   "id": 190039,
@@ -86,8 +81,7 @@
   "directory": "chars/Columbina",
   "image": "Covers/Columbina.png",
   "pmx": "哥伦比娅(Columbina) R18 ver1.0.pmx",
-  "base": "https://carlutic.github.io/paperplane_7/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_7/"
  },
  {
   "id": 190040,
@@ -101,7 +95,6 @@
   "directory": "chars/Aglaeaby",
   "image": "Covers/Aglaeaby.png",
   "pmx": "阿格莱雅 R18 V1.pmx",
-  "base": "https://carlutic.github.io/paperplane_7/",
-  "noPhysics": true
+  "base": "https://carlutic.github.io/paperplane_7/"
  }
 ]
